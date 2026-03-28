@@ -9,17 +9,6 @@ st.set_page_config(layout="wide")
 
 st.title("Conversational BI Agent using Llama3")
 
-st.write("""
-Ask questions in plain English.
-
-Example questions:
-• Top 10 products by reorder rate
-• Orders by day of week
-• Average basket size by department
-• Top aisles by sales
-""")
-
-
 # initialize database once
 @st.cache_resource
 def init_db():
