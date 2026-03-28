@@ -7,7 +7,7 @@ from charts import create_chart
 
 st.set_page_config(layout="wide")
 
-st.title("Conversational BI Agent using Llama3")
+st.title("Conversational BI Agent")
 
 # initialize database once
 @st.cache_resource
